@@ -43,7 +43,9 @@ This repository contains the
 (`evmfs`) static binary data.
 
 - [Logos](
-     logos.md)
+    logos.md)
+- [Authors](
+    AUTHORS.md)
 
 ### License
 
