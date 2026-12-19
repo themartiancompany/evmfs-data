@@ -32,6 +32,18 @@ A squared logo derived from landscape.
 
 ##### Platform specific formats
 
+- [Android / PWA manifest (192x192)](
+    icon-192.png)
+  ([GIMP `.xcf` source file](
+     icon-192.xcf)
+
+
+- [Android / PWA manifest (512x512)](
+    icon-512.png)
+  ([GIMP `.xcf` source file](
+     icon-512.xcf)
+
+
 - [Windows apps' *Large Tile at 400% scale*](
     Square310x310Logo.scale-400.png)
   ([GIMP `.xcf` source file](
@@ -96,18 +108,6 @@ Portrait of Phoeck, the eternal swan.
     apple-touch-icon.png)
   ([GIMP `.xcf` source file](
      apple-touch-icon.xcf)
-
-
-- [Android / PWA manifest (192x192)](
-    icon-192.png)
-  ([GIMP `.xcf` source file](
-     icon-192.xcf)
-
-
-- [Android / PWA manifest (512x512)](
-    icon-512.png)
-  ([GIMP `.xcf` source file](
-     icon-512.xcf)
 
 
 - [Mac `.icns` icon](
