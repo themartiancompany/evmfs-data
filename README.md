@@ -29,7 +29,7 @@
 <div
    align="center">
   <a
-     href="evmfs-landscape.png">
+     href="https://evmfs.humaninstrumentalityproject.org">
     <img
        src="evmfs-landscape.png"
        width="500"
@@ -39,7 +39,7 @@
 
 This repository contains the
 [Ethereum Virtual Machine File System](
-  https://github.com/themartiancompany/evmfs)
+  https://evmfs.humaninstrumentalityproject.org)
 (`evmfs`) static binary data.
 
 - [Logos](
@@ -52,3 +52,6 @@ This repository contains the
 The Ethereum Virtual Machine File System is written
 and developed by Pellegrino Prevete and released under the
 terms of the GNU Affero General Public License version 3.
+
+### [Project homepage](
+      https://evmfs.humaninstrumentalityproject.org)
