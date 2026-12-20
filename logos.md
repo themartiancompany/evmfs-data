@@ -82,7 +82,32 @@ A landscape with a specific aspect ratio for popular websites.
 
 #### Phoeck
 
-Portrait of Phoeck, the eternal swan.
+
+Phoeck, the eternal swan.
+
+<div
+   align="center">
+  <a
+     href="phoeck.png">
+    <img
+       src="phoeck.png"
+       width="500"
+    />
+  </a>
+</div>
+
+
+##### Platform specific formats
+
+- [Browser-compatible `favicon.ico`](
+    favicon.ico)
+  ([GIMP `.xcf` source file](
+     evmfs-favicon.xcf)
+
+
+#### Phoeck Portrait
+
+Portrait of Phoeck.
 
 <div
    align="center">
@@ -99,9 +124,9 @@ Portrait of Phoeck, the eternal swan.
 ##### Platform specific formats
 
 - [Browser-compatible `favicon.ico`](
-    favicon.ico)
+    phoeckface-favicon.ico)
   ([GIMP `.xcf` source file](
-     evmfs-favicon.xcf)
+     phoeckface-favicon.xcf)
 
 
 - [iOS home screen icon](
