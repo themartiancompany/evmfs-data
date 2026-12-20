@@ -14,7 +14,7 @@ Landscape original logo.
 </div>
 
 
-#### Square logo
+### Square logo
 
 A squared logo derived from landscape.
 
@@ -30,12 +30,7 @@ A squared logo derived from landscape.
 </div>
 
 
-##### Platform specific formats
-
-- [Android / PWA manifest (192x192)](
-    icon-192.png)
-  ([GIMP `.xcf` source file](
-     icon-192.xcf)
+#### Platform specific formats
 
 
 - [Android / PWA manifest (512x512)](
@@ -50,7 +45,7 @@ A squared logo derived from landscape.
     Square310x310Logo.scale-400.xcf)
 
 
-#### Landscape logo
+### Landscape logo
 
 A landscape with a specific aspect ratio for popular websites.
 
@@ -66,7 +61,7 @@ A landscape with a specific aspect ratio for popular websites.
 </div>
 
 
-##### Platform specific formats
+#### Platform specific formats
 
 - [Github social media preview](
     evmfs-landscape.png)
@@ -80,7 +75,7 @@ A landscape with a specific aspect ratio for popular websites.
     Wide310x150Logo.scale-400.xcf)
 
 
-#### Phoeck
+### Phoeck
 
 
 Phoeck, the eternal swan.
@@ -97,15 +92,22 @@ Phoeck, the eternal swan.
 </div>
 
 
-##### Platform specific formats
+#### Platform specific formats
 
 - [Browser-compatible `favicon.ico`](
     favicon.ico)
   ([GIMP `.xcf` source file](
      evmfs-favicon.xcf)
+  Jelly Android browser and Chromium for
+  desktop loads by default this one.
 
+- [Android / PWA manifest (192x192)](
+    icon-192.png)
+  ([GIMP `.xcf` source file](
+     icon-192.xcf)
+  Chromium for Android loads by default this one though.
 
-#### Phoeck Portrait
+### Phoeck Portrait
 
 Portrait of Phoeck.
 
@@ -121,7 +123,7 @@ Portrait of Phoeck.
 </div>
 
 
-##### Platform specific formats
+#### Platform specific formats
 
 - [Browser-compatible `favicon.ico`](
     phoeckface-favicon.ico)
@@ -153,7 +155,7 @@ Portrait of Phoeck.
      evmfs-vista.xcf)
 
 
-### License
+## License
 
 The Ethereum Virtual Machine File System (EVMFS)
 is written and developed by Pellegrino Prevete and released under the
@@ -162,5 +164,5 @@ terms of the
   COPYING).
 
 
-### [Project homepage](
+## [Project homepage](
       https://evmfs.humaninstrumentalityproject.org)
