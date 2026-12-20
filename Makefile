@@ -106,10 +106,11 @@ build-html:
 	  "$(BUILD_DIR)/index.html"; \
 	rm \
 	  -vf \
-	  "$(BUILD_DIR)/"*".tags" \
-	  "$(BUILD_DIR)/build/"*".tags.html" \
-	  "$(BUILD_DIR)/build/"*".md" \
-	  "$(BUILD_DIR)/build/"*".rst"
+	  "$(BUILD_DIR)/favicon.html" \
+	  "$(BUILD_DIR)/"*".tags.html" \
+	  "$(BUILD_DIR)/"*".tags.html" \
+	  "$(BUILD_DIR)/"*".md" \
+	  "$(BUILD_DIR)/"*".rst"
 
 
 build-html-md-docutils:
